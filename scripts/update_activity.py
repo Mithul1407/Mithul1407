@@ -4,7 +4,8 @@ from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from urllib.request import Request, urlopen
 from pathlib import Path
-import os\nimport re
+import os
+import re
 
 USER = "Mithul1407"
 OUT = Path("cards/activity.svg")
@@ -23,19 +24,19 @@ class Cells(HTMLParser):
                 self.current_date = date.fromisoformat(a["data-date"])
                 self.current_count = int(a.get("data-count", "0"))
                 label = a.get("aria-label", "")
-                match = re.search(r"(\\d+) contributions?", label)
+                match = re.search(r"(\d+) contributions?", label)
                 if match:
                     self.current_count = int(match.group(1))
             except ValueError:
                 self.current_date = None
         elif self.current_date and tag in ("tool-tip", "span"):
             label = a.get("aria-label", "") or a.get("title", "")
-            match = re.search(r"(\\d+) contributions?", label)
+            match = re.search(r"(\d+) contributions?", label)
             if match:
                 self.current_count = int(match.group(1))
     def handle_data(self, data):
         if self.current_date:
-            match = re.search(r"(\\d+) contributions?", data)
+            match = re.search(r"(\d+) contributions?", data)
             if match:
                 self.current_count = int(match.group(1))
     def handle_endtag(self, tag):
