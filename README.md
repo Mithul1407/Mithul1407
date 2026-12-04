@@ -1,7 +1,7 @@
 <!-- Profile README for Mithul A. | Generated card artwork lives in /cards -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Mithul1407/Mithul1407/main/cards/hero.svg" width="100%" alt="Mithul A. — Data Science student exploring Data Analytics, AI and intelligent automation"/>
+<img src="https://raw.githubusercontent.com/Mithul1407/Mithul1407/main/cards/hero.svg?v=5" width="100%" alt="Mithul A. — Data Science student exploring Data Analytics, AI and intelligent automation"/>
 
 <a href="https://www.linkedin.com/in/mithul-a-a207a336b"><img src="https://raw.githubusercontent.com/Mithul1407/Mithul1407/main/cards/linkedin.svg" width="32.5%" alt="LinkedIn"/></a>
 <a href="https://github.com/Mithul1407?tab=repositories"><img src="https://raw.githubusercontent.com/Mithul1407/Mithul1407/main/cards/projects.svg" width="32.5%" alt="Projects"/></a>
