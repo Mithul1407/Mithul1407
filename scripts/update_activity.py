@@ -86,11 +86,11 @@ def main():
 <rect class="bg" x="1" y="1" width="998" height="283" rx="22"/>
 <text x="28" y="38" class="a" font-size="14" letter-spacing="3">GITHUB ACTIVITY · LAST 12 MONTHS</text>
 <text x="28" y="77" class="t" font-size="27" font-weight="700">{total:,}</text><text x="28" y="99" class="m" font-size="12">contributions</text>
-<text x="210" y="77" class="t" font-size="27" font-weight="700">{streak}</text><text x="210" y="99" class="m" font-size="12">current streak (days)</text>
+<text x="210" y="77" class="t" font-size="27" font-weight="700">{streak}</text><text x="210" y="99" class="m" font-size="12">contribution streak (days)</text>
 <text x="390" y="77" class="t" font-size="27" font-weight="700">{len(active)}</text><text x="390" y="99" class="m" font-size="12">active days</text>
 <text x="570" y="77" class="t" font-size="16" font-weight="700">{busiest_text}</text><text x="570" y="99" class="m" font-size="12">busiest day</text>
 <g class="bars">{bars}</g><g>{''.join(cells)}</g>
-<text x="28" y="275" class="m" font-size="10">GitHub contribution calendar · authenticated GraphQL · refreshed {end.isoformat()}</text>
+<text x="28" y="275" class="m" font-size="10">Qualifying GitHub contributions only · logins are not counted · refreshed {end.isoformat()}</text>
 </svg>"""
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(svg, encoding="utf-8")
